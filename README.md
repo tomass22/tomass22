@@ -1,6 +1,6 @@
 ---
 
-<details open>
+<details>
   <summary><h2>🗓️ Growth Timeline</h2></summary>
 
 - (**26.07 ~ Present**) - AWSKRUG University Student Group 10기
@@ -15,7 +15,7 @@
 
 ---
 
-<details open>
+<details>
   <summary><h2>🛠️ Tech Stacks</h2></summary>
 
 ### Frontend
