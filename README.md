@@ -1,5 +1,7 @@
 ---
 
+개인 블로그: https://tomass-blog.pages.dev/
+
 <details>
   <summary><h2>🗓️ Growth Timeline</h2></summary>
 
